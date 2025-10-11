@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal website of Diana Aliyeva (Capstone Project II)">
+<meta name="author" content="Diana Aliyeva">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var path = location.pathname.split('/').pop() || 'index.html';
+  var links = document.querySelectorAll('nav a');
+  links.forEach(function(a){
+    var href = a.getAttribute('href');
+    if(href === path) {
+      a.classList.add('active');
+      a.setAttribute('aria-current','page');
+    }
+  });
+});
+</script>
+
+<title>Weekly Schedule — Flexbox</title>
+</head>
+<body>
+<header>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="schedule_grid.html">Schedule (Grid)</a>
+    <a href="schedule_flex.html">Schedule (Flex)</a>
+    <a href="schedule_float.html">Schedule (Float)</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="questionnaire.html">Questionnaire</a>
+    <a href="bootstrap_home.html">Bootstrap Home</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Weekly Schedule — Flexbox</h1>
+  <hr class="fancy">
+  <div class="flex-schedule">
+    <article class="card"><h3>Monday</h3><p>10:00-11:15 Physics I<br>14:30-15:45 Career Development and Skills<br>17:30-18:45 Cyber Security Fundamentals<br>20:00-21:30 Online lesson with students</p></article>
+    <article class="card"><h3>Tuesday</h3><p>10:00-11:15 Web &amp; Mobile I<br>11:15-12:45 Physics I Lab<br>14:30-15:45 Public Affairs &amp; Governance<br>17:00-21:30 Lessons with students</p></article>
+    <article class="card"><h3>Wednesday</h3><p>10:00-11:15 Physics I<br>16:00-20:00 Student lessons</p></article>
+    <article class="card"><h3>Thursday</h3><p>10:00-11:15 Web &amp; Mobile I<br>13:00-14:15 Public Affairs &amp; Governance<br>15:00-20:30 Lessons + Cyber Security</p></article>
+    <article class="card"><h3>Friday</h3><p>15:00-20:00 Online/Offline lessons</p></article>
+    <article class="card"><h3>Saturday</h3><p>10:00-11:30 Online lessons</p></article>
+  </div>
+  <footer class="site-footer"><p>&copy; 2025 Diana Aliyeva</p></footer>
+</main>
+</body>
+</html>

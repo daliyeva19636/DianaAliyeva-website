@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal website of Diana Aliyeva (Capstone Project II)">
+<meta name="author" content="Diana Aliyeva">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var path = location.pathname.split('/').pop() || 'index.html';
+  var links = document.querySelectorAll('nav a');
+  links.forEach(function(a){
+    var href = a.getAttribute('href');
+    if(href === path) {
+      a.classList.add('active');
+      a.setAttribute('aria-current','page');
+    }
+  });
+});
+</script>
+
+<title>Gallery — Diana Aliyeva</title>
+</head>
+<body>
+<header>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="schedule_grid.html">Schedule (Grid)</a>
+    <a href="schedule_flex.html">Schedule (Flex)</a>
+    <a href="schedule_float.html">Schedule (Float)</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="questionnaire.html">Questionnaire</a>
+    <a href="bootstrap_home.html">Bootstrap Home</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Photo Gallery</h1>
+  <hr class="fancy">
+  <div class="gallery-grid">
+    <figure><img src="images/profile.jpg" alt="Profile"><figcaption>Me</figcaption></figure>
+    <figure><img src="images/book1.png" alt="Book 1"><figcaption>Favorite Book</figcaption></figure>
+    <figure><img src="images/book2.png" alt="Book 2"><figcaption>Favorite Book</figcaption></figure>
+  </div>
+  <footer class="site-footer"><p>&copy; 2025 Diana Aliyeva</p></footer>
+</main>
+</body>
+</html>

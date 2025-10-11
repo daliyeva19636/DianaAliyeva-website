@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal website of Diana Aliyeva (Capstone Project II)">
+<meta name="author" content="Diana Aliyeva">
+<link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var path = location.pathname.split('/').pop() || 'index.html';
+  var links = document.querySelectorAll('nav a');
+  links.forEach(function(a){
+    var href = a.getAttribute('href');
+    if(href === path) {
+      a.classList.add('active');
+      a.setAttribute('aria-current','page');
+    }
+  });
+});
+</script>
+
+<title>Contact — Diana Aliyeva</title>
+</head>
+<body>
+<header>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="education.html">Education</a>
+    <a href="schedule_grid.html">Schedule (Grid)</a>
+    <a href="schedule_flex.html">Schedule (Flex)</a>
+    <a href="schedule_float.html">Schedule (Float)</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="questionnaire.html">Questionnaire</a>
+    <a href="bootstrap_home.html">Bootstrap Home</a>
+  </nav>
+</header>
+<main class="container">
+  <h1>Contact Me</h1>
+  <hr class="fancy">
+  <form class="contact-form" action="mailto:daliyeva19636@ada.edu.az" method="post" enctype="text/plain">
+    <label for="name">Your Name</label>
+    <input id="name" name="name" type="text" placeholder="Your name" required>
+
+    <label for="email">Your Email</label>
+    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject" type="text" placeholder="Subject">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea>
+
+    <div class="form-row">
+      <label><input type="checkbox" name="subscribe" value="subscribe"> Subscribe to updates</label>
+      <label><input type="radio" name="contact_time" value="day"> Day</label>
+      <label><input type="radio" name="contact_time" value="evening"> Evening</label>
+    </div>
+
+    <label for="interest">Area of interest</label>
+    <select id="interest" name="interest">
+      <option value="it">Information Technology</option>
+      <option value="books">Books</option>
+      <option value="teaching">Teaching</option>
+    </select>
+
+    <button type="submit" class="btn-primary">Send</button>
+  </form>
+  <footer class="site-footer"><p>&copy; 2025 Diana Aliyeva</p></footer>
+</main>
+</body>
+</html>
